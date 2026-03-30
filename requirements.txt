@@ -1,2 +1,2 @@
-requests==2.32.*
+requests==2.33.*
 jsonschema==v4.25.*
